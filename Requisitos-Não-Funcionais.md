@@ -15,7 +15,7 @@
 | **Descrição** | O que o sistema deve garantir |
 | **Métrica** | Como será medido / verificado |
 | **Prioridade** | `Alta` / `Média` / `Baixa` |
-| **Situação** | `Implementado` / `Parcial` / `Não implementado` / `Fora do escopo`, conferido no código, nos testes e no CI em 19/10/2026; evidência e o que falta em [rastreabilidade](https://github.com/Guirenzo/Escambo/blob/main/docs/rastreabilidade.md) |
+| **Situação** | `Implementado` / `Parcial` / `Não implementado` / `Fora do escopo`, conferido no código, nos testes e no CI em 19/10/2026; evidência e o que falta em [rastreabilidade](Rastreabilidade) |
 
 ---
 
@@ -126,7 +126,7 @@ Confiabilidade    → integridade de dados, tratamento de erros
 | ID | Descrição | Métrica | Prioridade | Situação |
 |---|---|---|---|---|
 | RNF-039 | O sistema deve tratar erros inesperados sem expor stack traces ao usuário | Try/catch global com resposta padronizada em formato JSON | Alta | Implementado |
-| RNF-040 | O sistema deve ter monitoramento de erros em produção | Integração com ferramenta de APM/error tracking (ex: Sentry) | Média | Parcial |
+| RNF-040 | O sistema deve ter monitoramento de erros em produção | Integração com ferramenta de APM/error tracking (ex: Sentry) | Média | Implementado |
 
 ---
 
